@@ -26,4 +26,4 @@ Este proyecto está en desarrollo activo y será refactorizado para mejorar su a
 
 ---
 
-**[argos-snz]** | **[Tu Enlace de LinkedIn]**
+**Antonela S.** | **https://www.linkedin.com/in/antonela-magal%C3%AD-s%C3%A1nchez-8a8280133/**
